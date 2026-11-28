@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-28T01:16:23.557092+00:00",
+  "updatedAt": "2026-11-28T23:30:09.231155+00:00",
   "source": "Premier League PulseLive Public Data",
   "nextMatch": {
-    "fixtureId": 129040.0,
-    "dateUtc": "2026-11-28T15:00:00+00:00",
-    "timestamp": 1795878000,
+    "fixtureId": 129051.0,
+    "dateUtc": "2026-12-02T20:15:00+00:00",
+    "timestamp": 1796242500,
     "status": "U",
     "competition": "Premier League",
     "round": {
-      "id": 19772.0,
+      "id": 19773.0,
       "compSeason": {
         "label": "English Premier League Season 2026/2027",
         "competition": {
@@ -23,7 +23,7 @@
         },
         "id": 841.0
       },
-      "gameweek": 12.0,
+      "gameweek": 13.0,
       "competitionPhase": {
         "id": 8163.0,
         "type": "L",
@@ -33,12 +33,12 @@
         ]
       }
     },
-    "homeTeam": "Manchester United",
-    "awayTeam": "Brentford",
-    "homeLogo": "Man Utd",
-    "awayLogo": "Brentford",
-    "venue": "Old Trafford",
-    "city": "Manchester"
+    "homeTeam": "Newcastle United",
+    "awayTeam": "Manchester United",
+    "homeLogo": "Newcastle",
+    "awayLogo": "Man Utd",
+    "venue": "St. James' Park",
+    "city": "Newcastle"
   },
   "liveMatch": null
 }
