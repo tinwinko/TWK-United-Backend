@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-05T00:46:55.567441+00:00",
+  "updatedAt": "2026-12-05T23:55:43.286155+00:00",
   "source": "Premier League PulseLive Public Data",
   "nextMatch": {
-    "fixtureId": 129059.0,
-    "dateUtc": "2026-12-05T15:00:00+00:00",
-    "timestamp": 1796482800,
+    "fixtureId": 129066.0,
+    "dateUtc": "2026-12-13T19:00:00+00:00",
+    "timestamp": 1797188400,
     "status": "U",
     "competition": "Premier League",
     "round": {
-      "id": 19774.0,
+      "id": 19775.0,
       "compSeason": {
         "label": "English Premier League Season 2026/2027",
         "competition": {
@@ -23,7 +23,7 @@
         },
         "id": 841.0
       },
-      "gameweek": 14.0,
+      "gameweek": 15.0,
       "competitionPhase": {
         "id": 8163.0,
         "type": "L",
@@ -33,12 +33,12 @@
         ]
       }
     },
-    "homeTeam": "Manchester United",
-    "awayTeam": "Coventry City",
-    "homeLogo": "Man Utd",
-    "awayLogo": "Coventry",
-    "venue": "Old Trafford",
-    "city": "Manchester"
+    "homeTeam": "Crystal Palace",
+    "awayTeam": "Manchester United",
+    "homeLogo": "Crystal Palace",
+    "awayLogo": "Man Utd",
+    "venue": "Selhurst Park",
+    "city": "London"
   },
   "liveMatch": null
 }
