@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-13T07:25:42.363910+00:00",
+  "updatedAt": "2026-12-14T07:33:08.575395+00:00",
   "source": "Premier League PulseLive Public Data",
   "nextMatch": {
-    "fixtureId": 129066.0,
-    "dateUtc": "2026-12-13T19:00:00+00:00",
-    "timestamp": 1797188400,
+    "fixtureId": 129073.0,
+    "dateUtc": "2026-12-20T16:30:00+00:00",
+    "timestamp": 1797784200,
     "status": "U",
     "competition": "Premier League",
     "round": {
-      "id": 19775.0,
+      "id": 19776.0,
       "compSeason": {
         "label": "English Premier League Season 2026/2027",
         "competition": {
@@ -23,7 +23,7 @@
         },
         "id": 841.0
       },
-      "gameweek": 15.0,
+      "gameweek": 16.0,
       "competitionPhase": {
         "id": 8163.0,
         "type": "L",
@@ -33,11 +33,11 @@
         ]
       }
     },
-    "homeTeam": "Crystal Palace",
+    "homeTeam": "Arsenal",
     "awayTeam": "Manchester United",
-    "homeLogo": "Crystal Palace",
+    "homeLogo": "Arsenal",
     "awayLogo": "Man Utd",
-    "venue": "Selhurst Park",
+    "venue": "Emirates Stadium",
     "city": "London"
   },
   "liveMatch": null
