@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T21:03:03.289176+00:00",
+  "updatedAt": "2026-12-20T21:20:05.192277+00:00",
   "source": "Premier League PulseLive Public Data",
   "nextMatch": {
-    "fixtureId": 129073.0,
-    "dateUtc": "2026-12-20T16:30:00+00:00",
-    "timestamp": 1797784200,
+    "fixtureId": 129090.0,
+    "dateUtc": "2026-12-27T16:30:00+00:00",
+    "timestamp": 1798389000,
     "status": "U",
     "competition": "Premier League",
     "round": {
-      "id": 19776.0,
+      "id": 19777.0,
       "compSeason": {
         "label": "English Premier League Season 2026/2027",
         "competition": {
@@ -23,7 +23,7 @@
         },
         "id": 841.0
       },
-      "gameweek": 16.0,
+      "gameweek": 17.0,
       "competitionPhase": {
         "id": 8163.0,
         "type": "L",
@@ -33,12 +33,12 @@
         ]
       }
     },
-    "homeTeam": "Arsenal",
-    "awayTeam": "Manchester United",
-    "homeLogo": "Arsenal",
-    "awayLogo": "Man Utd",
-    "venue": "Emirates Stadium",
-    "city": "London"
+    "homeTeam": "Manchester United",
+    "awayTeam": "Nottingham Forest",
+    "homeLogo": "Man Utd",
+    "awayLogo": "Nott'm Forest",
+    "venue": "Old Trafford",
+    "city": "Manchester"
   },
   "liveMatch": null
 }
