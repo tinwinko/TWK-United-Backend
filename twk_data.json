@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-29T23:18:41.244008+00:00",
+  "updatedAt": "2026-12-30T23:26:35.041031+00:00",
   "source": "Premier League PulseLive Public Data",
   "nextMatch": {
-    "fixtureId": 129100.0,
-    "dateUtc": "2026-12-30T19:30:00+00:00",
-    "timestamp": 1798659000,
+    "fixtureId": 129106.0,
+    "dateUtc": "2027-01-02T12:30:00+00:00",
+    "timestamp": 1798893000,
     "status": "U",
     "competition": "Premier League",
     "round": {
-      "id": 19778.0,
+      "id": 19779.0,
       "compSeason": {
         "label": "English Premier League Season 2026/2027",
         "competition": {
@@ -23,7 +23,7 @@
         },
         "id": 841.0
       },
-      "gameweek": 18.0,
+      "gameweek": 19.0,
       "competitionPhase": {
         "id": 8163.0,
         "type": "L",
@@ -33,12 +33,12 @@
         ]
       }
     },
-    "homeTeam": "Manchester United",
-    "awayTeam": "Sunderland",
-    "homeLogo": "Man Utd",
-    "awayLogo": "Sunderland",
-    "venue": "Old Trafford",
-    "city": "Manchester"
+    "homeTeam": "Brighton & Hove Albion",
+    "awayTeam": "Manchester United",
+    "homeLogo": "Brighton",
+    "awayLogo": "Man Utd",
+    "venue": "American Express Stadium",
+    "city": "Falmer"
   },
   "liveMatch": null
 }
